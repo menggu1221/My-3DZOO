@@ -19,8 +19,8 @@ type Pet = {
 }
 
 const pets: Pet[] = [
-  { id: 'puppy', name: '아리', nickname: 'Ari', kind: '강아지', personality: '활발한 공놀이 대장', image: '/images/ari.png', color: 'peach', emoji: '🐶' },
-  { id: 'kitten', name: '대건', nickname: 'Daegun', kind: '친구', personality: '맹한 표정의 느긋한 장난꾸러기', image: '/images/daegun.png', color: 'sky', emoji: '😶' },
+  { id: 'puppy', name: '아리', nickname: 'Ari', kind: '강아지', personality: '활발한 공놀이 대장', image: `${import.meta.env.BASE_URL}images/ari.png`, color: 'peach', emoji: '🐶' },
+  { id: 'kitten', name: '대건', nickname: 'Daegun', kind: '친구', personality: '맹한 표정의 느긋한 장난꾸러기', image: `${import.meta.env.BASE_URL}images/daegun.png`, color: 'sky', emoji: '😶' },
 ]
 
 const moodText: Record<Mood, string> = { joy: '기분 최고', curious: '궁금해요', sleepy: '살짝 졸려요', excited: '신났어요!' }
